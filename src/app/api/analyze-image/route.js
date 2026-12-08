@@ -37,7 +37,7 @@ Action guidance:
 Keep responses short, clear, structured, and easy to understand when spoken aloud.`;
 
 const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
-const GROQ_VISION_MODEL = "meta-llama/llama-4-scout-17b-16e-instruct";
+const GROQ_VISION_MODEL = "qwen/qwen3.8-27b";
 const FALLBACK_RESULT = "Unable to analyze the image at the moment.";
 const IMAGE_TOO_LARGE_RESULT = "Image too large. Please try again.";
 const MAX_IMAGE_LENGTH = 2_000_000;
